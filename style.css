@@ -1,0 +1,385 @@
+
+
+:root {
+  --dark: #3a2418;      /* walnut */
+  --brand: #8f5124;     /* wanza wood */
+  --honey: #e9b872;     /* varnish highlight */
+  --page: #f3f1ec;      /* page background */
+  --card: #ffffff;
+  --text: #333333;
+  --line: #d9cfc3;
+  --radius: 10px;
+
+    /* one background colour for each page */
+  --page-home: #f7f2ea;      /* cream */
+  --page-catalog: #f1f4ee;   /* soft green */
+  --page-quote: #eef2f5;     /* soft blue-grey */
+}
+
+/*  2. Reset (box model)  */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--page);
+}
+
+/* NEW: the word after the dot is the class on each page's <body> */
+body.home    { background-color: var(--page-home); }
+body.catalog { background-color: var(--page-catalog); }
+body.quote   { background-color: var(--page-quote); }
+
+/* Headings  */
+h1, h2, h3 {
+  font-family: "Zilla Slab", Georgia, serif;
+  line-height: 1.2; ;
+  color: var(--dark);
+}
+
+h1 { 
+  font-size: 2rem;
+  margin: 0 0 8px; 
+}
+
+h2 { 
+  font-size: 1.5rem; 
+  border-left: 6px solid var(--brand); /* brown bar beside the title */
+  padding-left: 12px; }
+
+/*  Header  */
+header {
+  background-color: var(--dark);
+  color: white;
+  text-align: left;
+  padding: 40px 24px;
+}
+
+header h1 { 
+  color: white;
+}
+
+header p { 
+  margin: 4px 0; 
+}
+header .hours {
+  text-align:right;   /* keeps the hours on the left */
+}
+/* home page header: name on the left, hours on the right */
+.home header {
+  display: flex;
+  flex-wrap: wrap;                 /* lets the hours drop down on phones */
+  justify-content: space-between;  /* pushes the two blocks apart */
+  align-items: center;             /* lines them up vertically */
+  gap: 16px;
+}
+.home header .hours {
+  text-align: right;
+}
+
+/*  Sticky navigation (Flexbox)  / top menu */
+nav {
+  position: sticky; /* stays on screen when you scroll */
+  top: 0;
+  z-index: 10; /* sits above other things */
+  background-color: var(--brand);
+  border-top: 4px solid var(--honey);
+  display: flex;      /* NEW: puts name and links in one row */
+  flex-wrap: wrap;
+  justify-content: space-between;   /* name far left, links far right */
+  align-items: center;
+  padding: 8px 24px;
+}
+
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+}
+
+nav .brand {
+  font-family: "Zilla Slab", Georgia, serif;
+  font-size: 1.4rem;
+  padding-left: 0;
+}
+
+/*  Links (order: link, visited, hover, active)  */
+a:link { color: var(--brand); }
+a:visited { color: var(--dark); }
+a:hover { color: var(--dark); text-decoration: none; }
+a:focus { outline: 3px solid var(--honey); }
+a:active { color: var(--brand); }
+
+/* Links inside the menu */
+nav a:link, nav a:visited 
+{ 
+  color: white; 
+  text-decoration: none;
+}
+nav a:hover, nav a:focus  
+{ 
+  background-color: var(--dark); 
+  color: white; 
+}
+/*  highlights the page you are on */
+nav a[aria-current="page"] 
+{ 
+  background-color: var(--honey); 
+  color: var(--dark); 
+}
+
+/*  Page layout  */
+/*  .page holds the side column and the main content */
+.page {
+  display: grid;
+  grid-template-columns: 1fr;   /* phones: 1 column */
+  gap: 32px;
+  max-width: 1200px;            /* make this bigger for a wider page */
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+/*  the side column */
+.side h2 { 
+  font-size: 1.15rem; 
+}
+.side ul { 
+  padding-left: 20px; 
+}
+.side img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+
+/*   Main content, centred  */
+main {
+  min-width: 0;
+}
+
+section { 
+  margin-bottom: 32px; 
+}
+
+hr { 
+  border: none; 
+  border-top: 2px dashed var(--line); 
+  margin: 32px 0; 
+}
+.center { 
+  text-align: center; 
+}
+
+/*  Numbered lists (NEW)  */
+.steps {
+  list-style: none;           /* hides the normal 1. 2. 3. */
+  padding: 0;
+  counter-reset: step;        /* start counting */
+}
+.steps li {
+  counter-increment: step;    /* add 1 for each item */
+  position: relative;
+  padding-left: 48px;         /* room for the circle */
+  margin-bottom: 14px;
+  min-height: 34px;
+}
+.steps li::before {           /* draws the numbered circle */
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: var(--brand);
+  color: white;
+}
+
+/*  Button link  */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  background-color: var(--brand);
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+a.btn:link, a.btn:visited {
+   color: white; 
+}
+
+a.btn:hover, a.btn:focus,button:hover, button:focus {
+  background-color: var(--dark);
+  color: white;
+  transform: translateY(-2px); /* lifts a little */
+}
+
+/*  Images and cards  */
+img { 
+  max-width: 100%; 
+  height: auto; 
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 24px 0;
+}
+.cards figure {
+  margin: 0;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(58, 36, 24, 0.15);
+  overflow: hidden;              /* keeps the image inside the rounded corners */
+}
+.cards img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;             /* crops instead of stretching the photo */
+}
+figcaption { 
+  text-align: center; 
+  font-weight: 600; 
+}
+figcaption p { 
+  margin: 12px; 
+}
+
+/*   Table  */
+.table-wrap {   /* scrolls sideways on small phones */
+  overflow-x: auto; 
+}   
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card);
+}
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+th { 
+  background-color: var(--dark); 
+  color: white; 
+}
+tr:nth-child(even) { 
+  background-color: #f6eee3; 
+}
+tbody tr:hover { 
+  background-color: #fbe3c0; 
+}
+
+/*   Video  */
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  margin: 0 auto;
+  border: none;
+  border-radius: var(--radius);
+}
+
+/*  Form  */
+form {
+  display: grid;    /* boxes can sit side by side */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 24px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(58, 36, 24, 0.15);
+}
+.wide  {      /*  uses the whole row */
+  grid-column: 1 / -1; 
+}   
+label { 
+  display: block;
+  font-weight: 600; 
+}
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+input:focus, select:focus, textarea:focus { 
+  outline: 3px solid var(--honey); 
+}
+button {
+  grid-column: 1 / -1;          /* button uses the whole row */
+  padding: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: white;
+  background-color: var(--brand);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/*   Footer  */
+footer {
+  background-color: var(--dark);
+  color: white;
+  text-align: left;
+  padding: 24px ;
+}
+
+footer .cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+footer h3 { 
+  color: var(--honey);
+   margin: 0 0 8px; 
+}
+footer p { 
+  margin: 4px 0; 
+}
+footer a:link, footer a:visited { 
+  color: var(--honey); 
+}
+footer a:hover, footer a:focus { 
+  color: white; 
+}
+
+/*  14. Bigger screens (media queries)  */
+@media (min-width: 600px) {
+  h1 { font-size: 2.5rem; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .page  { grid-template-columns: 240px 1fr; }   /* side column + content */
+}
+/* Turn motion off for users who ask for that */
+@media (prefers-reduced-motion: reduce) {
+  .btn, button { transition: none; }
+}
