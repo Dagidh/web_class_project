@@ -3,31 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catalog &amp; Wood Types | ethio Woodwork</title>
+  <title>Catalog &amp; Wood Types | Abay Woodwork</title>
   <meta name="description" content="Ethio Woodwork & Furniture Workshop specializes in custom solid-wood furniture We use locally sourced hardwood and traditional joinery techniques.">
-  <link rel="logo" href="images/logo.svg">
+  <link rel="icon" href="images/logo.svg">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Zilla+Slab:wght@700&display=swap">
+  
+  <link rel="stylesheet" href="style.css">
+
 </head>
-<body>
+<body class="catalog">
 
   <header>
     <h1>Furniture Catalog &amp; Timber Guide</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home page</a></li>
-        <li><a href="quote.html">Request a custom piece</a></li>
-      </ul>
-    </nav>
   </header>
+
+  <nav class="top">
+    <a class="brand" href="index.html">Abay Woodwork</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cataloge.html" aria-current="page">Catalog &amp; wood types</a></li>
+      <li><a href="quote.html">Request a custom piece</a></li>
+    </ul>
+  </nav>
+
+   <div class="page">
+  <aside class="side">
+    <h2>On this page</h2>
+    <ul><li><a href="#woods">Wood types</a></li><li><a href="#prices">Price list</a></li><li><a href="#order">How to order</a></li></ul>
+  </aside>
 
   <main>
     <section>
-      <h2>Standard Workshop Price List</h2>
+      <h2 id="woods">Standard Workshop Price List</h2>
       <p>All pieces are made to order. Prices vary based on timber selection and custom dimensions.</p>
 
     <p>Choosing the <b>right wood </b> is the most important step in building furniture that fits both your home and your budget. we offer a curated selection of native and regional timbers known for their distinct grain patterns, natural colors, and structural strength.</p>
 
    
-    
+      <div class="cards">
         <figure>
           <img src="images/woodcolor.jpg" alt="types of wood colors" width="400">
           <figcaption>
@@ -47,10 +61,16 @@
             <p>each color and wood represet a lot</p>
           </figcaption>
         </figure>
- <p>The starting prices listed in the table below reflect standard residential dimensions and our signature three-coat matte varnish finish. If your space requires extra length, built-in storage drawers, custom wood staining, or intricate hand-carved details, our carpenters will adjust the build plan and provide a clear, itemized quote before cutting a single board. Browse our standard models below to compare estimated build times and timber options, then reach out through our quote page when you are ready to start your project.</p>
-<h2>Understanding Our Timber &amp; Custom Pricing</h2>
+        </div>
 
-      <table border="1">
+
+ <p>The starting prices listed in the table below reflect standard residential dimensions and our signature three-coat matte varnish finish. If your space requires extra length, built-in storage drawers, custom wood staining, or intricate hand-carved details, our carpenters will adjust the build plan and provide a clear, itemized quote before cutting a single board. Browse our standard models below to compare estimated build times and timber options, then reach out through our quote page when you are ready to start your project.</p>
+
+        
+<h2 id="prices">Standard workshop price list</h2>
+
+        <div class="table-wrap">
+      <table>
         <thead>
           <tr>
             <th>Furniture Item</th>
@@ -86,12 +106,13 @@
           </tr>
         </tbody>
       </table>
+    </div>
     </section>
     <hr>
 
     <section>
-      <h2>How Our Custom Order Process Works</h2>
-      <ol>
+      <h2 id="order">How Our Custom Order Process Works</h2>
+      <ol class="steps">
         <li>Choose a furniture style and preferred timber from our table above.</li>
         <li>Submit your room measurements through our quote form.</li>
         <li>Visit the workshop to approve the wood grain and final price estimate.</li>
@@ -99,14 +120,14 @@
       </ol>
     </section>
   </main>
+   </div>
 
-  <footer>
-    <p>To Reach us  </p>
-    <p> email:<a href="mailto:abaywood@gemail.com">abaywood@gemail.com</a></p>
-    <p> phone number: <a href="tel:+1234567890">+251 (234) 567-890</a></p>
-    <address>
-      <p>churchill Street, Addis Ababa, Ethiopia</p>
-    </address>
+   <footer>
+    <div class="cols">
+      <div><h3>Contact us</h3><p> email:<a href="mailto:abaywood@gemail.com">abaywood@gemail.com</a></p><p> phone number: <a href="tel:+1234567890">+251 (234) 567-890</a></p></div>
+      <div><h3>Visit</h3><address>Churchill Street, Addis Ababa, Ethiopia</address></div>
+      <div><h3>Pages</h3><p><a href="index.html">Home</a></p><p><a href="cataloge.html">Catalog</a></p><p><a href="quote.html">Request a piece</a></p></div>
+    </div>
     <p>&copy; 2026 ethio Woodwork &amp; Furniture Workshop</p>
   </footer>
 
