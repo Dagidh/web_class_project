@@ -5,20 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Abay Woodwork &amp; Furniture Workshop</title>
   <meta name="description" content="Ethio Woodwork & Furniture Workshop specializes in custom solid-wood furniture We use locally sourced hardwood and traditional joinery techniques.">
-  <link rel="logo" href="images/logo.svg">
-
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Zilla+Slab:wght@700&display=swap">
   
-  <link rel="stylesheet" href="style.css">
-
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Zilla+Slab:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
-<body class="home">
 
+
+<body class="home">
 <header>
-  <div>   <!-- left block starts -->
-    <h1>Abay Woodwork &amp; Furniture Workshop</h1>
-    <p><strong>Custom Solid-Wood Carpentry &amp; Home Furnishings</strong></p>
-  </div>  <!-- left block ends -->
+  <div class="title-block">   
+    <img class="header-logo" src="images/my_logo.png" alt="logo wood work">
+    <div>
+      <h1>Abay Woodwork &amp; Furniture Workshop</h1>
+      <p><strong>Custom Solid-Wood Carpentry &amp; Home Furnishings</strong></p>
+    </div>
+  </div>  
 
   <p class="hours">
     Open Monday – Saturday<br>
@@ -27,7 +29,7 @@
 </header>
   
   <nav class="top">
-    <a class="brand" href="index.html">Abay Woodwork</a>
+    <img class="brand-logo" src="images/my_logo.png" alt="abay wood work logo">
     <ul>
       <li><a href="index.html" aria-current="page">Home</a></li>
       <li><a href="cataloge.html">Catalog &amp; wood types</a></li>
@@ -36,29 +38,45 @@
   </nav>
 
   <div class="page">
-  <aside class="side">
+  <aside class="side follow">
     <h2>Workshop hours</h2>
     <p>Monday to Saturday<br>8:00 AM to 6:00 PM</p>
     <h2>We build</h2>
-    <ul><li>Beds</li><li>Dining tables</li><li>Doors</li><li>Office desks</li></ul>
+    <ul>
+      <li>Beds</li>
+      <li>Chairs</li>
+      <li>Dining tables</li>
+      <li>Doors</li>
+      <li>Office desks</li>
+      <li>Sofas</li>
+      <li>Wardrobes</li>
+    </ul>
     <p><a class="btn" href="quote.html">Request a piece</a></p>
+    
+<div class="extra"><h2>Our woods</h2>
+    <ul class="woods">
+  <li><span class="swatch wanza"></span>
+    <div><strong>Wanza (Cordia)</strong><br>Warm golden brown. Dining tables.</div></li>
+  <li><span class="swatch mahogany"></span>
+    <div><strong>Mahogany</strong><br>Deep reddish brown. Bed frames.</div></li>
+  <li><span class="swatch tid"></span>
+    <div><strong>Tid (Juniper)</strong><br>Reddish and fragrant. Doors.</div></li>
+  <li><span class="swatch pine"></span>
+    <div><strong>Pine</strong><br>Light and pale. Desks.</div></li>
+</ul>
+    <figure><img src="images/images2.jpg" alt="Sofa for a living room"><figcaption>Made for your living room</figcaption></figure></div>
   </aside>
-
 
   <main>
     <section>
-      <h2>Handcrafted Furniture Built to Last</h2>
+      <h2 id="top-work">Handcrafted Furniture Built to Last</h2>
       <p>We build custom solid-wood beds, dining tables, doors, and office desks tailored to your exact room measurements.</p>
       <p>Welcome to ethio Woodwork. Unlike mass-produced particleboard furniture that breaks after a few years, every piece we build is cut, joined, and hand-finished from locally sourced, kiln-dried hardwood.</p>
-
-      
       <p><a class="btn" href="quote.html">Request a custom piece</a></p>
-
     </section>
 
     <section>
-      <h2>Our Story &amp; Craftsmanship</h2>
-
+      <h2 id="story">Our Story &amp; Craftsmanship</h2>
         <p id="history">Founded by local master carpenters right here in our community, ethio Woodwork &amp; Furniture Workshop was built on a simple belief: furniture should be made once and built to last a lifetime. In a market flooded with mass-produced particleboard and thin plastic veneers that chip and sag after just a few seasons, we stay committed to the timeless durability of solid, locally sourced hardwood. Every plank of Wanza, Tid, and Mahogany that enters our workshop is carefully inspected and properly seasoned to ensure it withstands changing weather without warping, splitting, or losing its natural strength.</p>
 
         <p>When you commission a piece from us, you are working directly with the craftspeople who will measure, cut, join, and finish your furniture by hand. We take the time to understand your home or office space—whether you need a heavy-duty six-seater dining table for family gatherings, a custom-fitted wardrobe for a small bedroom, or a carved solid-wood entrance door. Instead of relying on weak staples or cheap glue, our builders use traditional mortise-and-tenon joinery paired with four-stage hand sanding and protective natural finishes, resulting in smooth, heirloom-quality pieces you can be proud to pass down.</p>
@@ -86,13 +104,11 @@
             </figcaption>
           </figure>
         </div>
-      
-      
     </section>
     <hr>
 
     <section>
-      <h2>Simple Wood Care Tips</h2>
+      <h2 id="care">Simple Wood Care Tips</h2>
       <ol class="steps">
         <li>Wipe dust weekly using a dry, soft cotton cloth.</li>
         <li>Keep solid wood furniture away from direct midday sunlight to prevent fading.</li>
@@ -100,14 +116,20 @@
         <li>Apply natural beeswax polish once every six months.</li>
       </ol>
     </section>
-    <p class="center"> <strong>want to know more about wood?</strong> </p>
-      
-
-      <iframe title="Video about wood" width="200" height="200" src="https://www.youtube.com/embed/J0hAAxLPTrk?si=_IwRneAPmxXvM2bG" allowfullscreen></iframe>
-
-    
   </main>
   </div>
+
+  
+  <section class="video-block">
+    <iframe title="Video about wood" width="200" height="200" src="https://www.youtube.com/embed/J0hAAxLPTrk?si=_IwRneAPmxXvM2bG" allowfullscreen></iframe>
+    <div class="video-text">
+      <h2>Want to know more about wood?</h2>
+      <p>Each timber has its own colour, grain and strength. The video introduces many common types.</p>
+      <p>In our workshop we price tables in Wanza, beds in Mahogany, doors in Tid and desks in Pine. Not sure which suits your room? Tell us where the piece will go.</p>
+      <p><a class="btn" href="cataloge.html#prices">See prices</a> <a class="btn" href="quote.html">Ask us</a></p>
+    </div>
+  </section>
+
 
   <footer>
     <div class="cols">
